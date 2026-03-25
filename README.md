@@ -32,3 +32,14 @@ Input Video → Encoding → Transmission + Impairment → Decoding → Evaluati
 - FFmpeg (encoding/decoding)
 - tc/netem (network impairment)
 - matplotlib (visualization)
+
+# 📌 Philosophy
+
+This is not a consumer application.
+
+VidTxLab is a research-oriented system designed for:
+
+- learning
+- experimentation
+- reproducibility
+- system-level understanding
